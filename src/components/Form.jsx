@@ -3,8 +3,8 @@ import MapSelector from './Map.jsx';
 import PersianBirthDate from './PersianBirthDate.jsx';
 
 export default function SoftTebForm() {
-  function handleSubmition(evet) {
-    evet.preventDefault();
+  function handleSubmition(event) {
+    event.preventDefault();
 
     const fd = new FormData(event.target);
     const skillsGroup = fd.getAll('skills');
